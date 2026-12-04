@@ -1,3 +1,5 @@
+![Natsume Iroha (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Natsume Iroha (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
